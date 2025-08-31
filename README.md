@@ -34,3 +34,32 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+# Hedamo – Product Details Showcase
+
+This project is a frontend assignment for Hedamo.  
+It displays a product summary on the homepage and detailed product information using a **card-based design**, inspired by Samsung Weather's modular layout.
+
+---
+
+## 🚀 Features
+- Product summary on homepage with clickable cards
+- Detailed product view with:
+  - Features
+  - Nutrition info
+  - Traceability details
+  - User reviews
+- Fully responsive layout with **Tailwind CSS**
+- Deployed live on Vercel
+
+---
+
+## 📦 Tech Stack
+- Next.js 14
+- React
+- Tailwind CSS 3.4
+- TypeScript
+
+---
+
+

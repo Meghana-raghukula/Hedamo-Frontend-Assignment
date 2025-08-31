@@ -1,0 +1,68 @@
+[
+  {
+    "id": 1,
+    "name": "Hedamo Organic Honey",
+    "image": "https://kandrafoods.com/wp-content/uploads/2021/03/honey-varieties-with-comb-and-pollen.jpg",
+    "category": "Food",
+    "description": "Pure wild honey harvested from organic farms.",
+    "features": ["Unprocessed", "Nutrient-rich", "Eco-friendly"],
+    "nutrition": {
+      "calories": "70 kcal",
+      "sugar": "15g",
+      "protein": "0.2g"
+    },
+    "traceability": {
+      "origin": "Araku Valley, India",
+      "harvestDate": "2025-01-15"
+    },
+    "reviews": [
+      { "user": "Aarav", "comment": "Rich flavor and authentic taste." },
+      { "user": "Meera", "comment": "Perfect for my morning tea!" }
+    ],
+    "price": "₹450"
+  },
+  {
+    "id": 2,
+    "name": "Hedamo Wildflower Honey",
+    "image": "https://cdn.mos.cms.futurecdn.net/v2/t:1,l:0,cw:4743,ch:2667,q:80,w:4743/zcz8f72orNC9GKgm3tbqMY.jpg",
+    "category": "Food",
+    "description": "Sweet and floral honey collected from wildflowers.",
+    "features": ["Raw", "Floral aroma", "Antioxidant-rich"],
+    "nutrition": {
+      "calories": "68 kcal",
+      "sugar": "14g",
+      "protein": "0.1g"
+    },
+    "traceability": {
+      "origin": "Coorg, India",
+      "harvestDate": "2025-02-10"
+    },
+    "reviews": [
+      { "user": "Rohit", "comment": "Light and refreshing taste." },
+      { "user": "Priya", "comment": "Goes well with desserts." }
+    ],
+    "price": "₹520"
+  },
+  {
+    "id": 3,
+    "name": "Hedamo Forest Honey",
+    "image": "https://www.news-medical.net/image-handler/picture/2021/11/shutterstock_1154390287-1.jpg",
+    "category": "Food",
+    "description": "Thick, dark honey sourced from deep forest regions.",
+    "features": ["Raw & Unfiltered", "Medicinal properties", "Strong aroma"],
+    "nutrition": {
+      "calories": "75 kcal",
+      "sugar": "16g",
+      "protein": "0.3g"
+    },
+    "traceability": {
+      "origin": "Sundarbans, India",
+      "harvestDate": "2025-03-05"
+    },
+    "reviews": [
+      { "user": "Kabir", "comment": "Very strong flavor, love it!" },
+      { "user": "Ananya", "comment": "Great for sore throats." }
+    ],
+    "price": "₹600"
+  }
+]
